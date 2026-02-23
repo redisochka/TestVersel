@@ -1,0 +1,424 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    background: rgba(28, 28, 28, 1);
+    overflow-x: hidden;
+    height: 100%;
+
+}
+
+header {
+    position: absolute;
+    top:0%;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0);
+    backdrop-filter: blur(60px);
+    width: 100% ;
+    height: 200px;
+    font-family: 'Montserrat-Medium';
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logotype {
+    font-family: 'NauryzRedKeds';
+    font-size:calc(12px + 2vw);
+}
+
+.logotype:hover {
+    text-shadow: 0px 0px 60px rgba(255, 255, 255, 1);
+    transition: 1s;
+}
+
+.logotype:active {
+    text-shadow: 0px 0px 60px rgba(246, 81, 29, 1);
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.header-menu-container {
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Montserrat-Medium';
+    font-size:calc(12px + 1vw);
+}
+
+
+.menu-button:hover {
+    text-shadow: 0px 0px 60px rgba(255, 255, 255, 1);
+    transition: 1s;
+}
+
+.menu-button:active {
+    text-shadow: 0px 0px 60px rgba(246, 81, 29, 1);
+    transition: 1s;
+}
+
+
+.big_ball1 {
+    background: linear-gradient(90deg, rgba(254,101,79,1) 40%, rgba(246,81,29,1) 90%);
+    width: 1520px;
+    height: 1520px;
+    position: absolute;
+    display: flex;
+    justify-self: center;
+    left: 0%;
+    right: 0%;
+    top: 20%;
+    border-radius: 100%;
+    transform: rotate(120deg);
+    filter: blur(200px);
+}
+
+
+.boot {
+    height: 120px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    display: flex;
+    align-items: center
+}
+
+.boot2 {
+    height: 240px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    display: flex;
+    align-items: center
+}
+
+
+
+.container1 {
+    width: 100%;
+    max-width: none;
+    position: absolute;
+    top: 350px;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    font-family: "Montserrat-Regular";
+    color: white;
+    font-size: 20px;
+}
+
+.title {
+    font-family: 'NauryzRedKeds';
+    color: white;
+    font-size: 60px;
+    height: 120px;
+    Text-align: center
+}
+
+img{
+    border-radius: 45px;
+    width: 80%;
+}
+
+.product {
+    height: 300px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+  
+  
+.product-name {
+    display: flex;
+    text-align: left;
+}
+  
+.product-quantity {
+    display: flex;
+}
+  
+.quantity-btn {
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+  
+.quantity-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(60px);
+    border-radius: 25px;
+}
+  
+.quantity-input {
+    font-size: 16px;
+
+}
+  
+.grand-total {
+    font-family: "Montserrat-Regular";
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.grand-total1 {
+    font-family: "Montserrat-Regular";
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.grand-total2 {
+    font-family: "Montserrat-Regular";
+    font-size: 24px;
+}
+
+.price-total{
+    text-align: left;
+}
+
+.button{
+    background-color: rgba(217, 217, 217, 0.2) ;
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    border-radius: 100px;
+    display: flex;
+    align-self: end;
+    font-size: 20px;
+    align-items: center;
+    font-family: 'Montserrat-Regular';
+    padding: 20px 40px;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+    transition: 1s;
+}
+
+.button:hover{
+    background-color: rgba(217, 217, 217, 0.35);
+    color: #ffffff;
+}
+
+.button:active {
+    box-shadow: 0px 0px 6px rgba(255, 255, 255, 0.64);
+    transition: 0s;
+}
+
+.form-control{
+    font-family: 'Montserrat-Regular';
+    border-radius: 45px;
+}
+
+.mb-3{
+    text-align: left;
+}
+
+.photo{
+    display: flex;
+    align-content: flex-start ;
+}
+
+.product-quantity{
+    display: flex;
+    justify-content: center;
+}
+
+
+footer {
+    width: 100%;
+    height: 950px;
+    z-index: 1000;
+    margin-bottom: 0px;
+    background: rgba(28, 28, 28, 1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0);
+    backdrop-filter: blur(60px);
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+
+}
+
+.footer_logotype {
+    font-family: 'NauryzRedKeds';
+    font-size:calc(12px + 2vw);
+    margin-top: 90px;
+    margin-left: 160px;
+}
+
+.footer_logotype:hover {
+    text-shadow: 0px 0px 60px rgba(255, 255, 255, 1);
+    transition: 1s;
+}
+
+.footer_logotype:active {
+    text-shadow: 0px 0px 60px rgba(246, 81, 29, 1);
+}
+
+.footer-menu-container {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat-Medium';
+    text-align: right;
+    font-size:calc(12px + 1vw);
+    margin-top: 90px;
+    margin-right: 160px;
+}
+
+.footer-button{
+    margin-bottom: 90px;
+}
+
+.footer-button:hover {
+    text-shadow: 0px 0px 60px rgba(255, 255, 255, 1);
+    transition: 1s;
+}
+
+.footer-button:active {
+    text-shadow: 0px 0px 60px rgba(246, 81, 29, 1);
+    transition: 1s;
+}
+
+.text_footer1{
+    font-family: "Montserrat-Regular";
+    color: white;
+    margin-top: 460px;
+    margin-left: 160px;
+    font-size: 60px;
+
+}
+
+.text_footer2{
+    font-family: "Montserrat-Regular";
+    color: white;
+    margin-left: 160px;
+    margin-top: 70px;
+    font-size: 16px;
+}
+
+.text_footer3{
+    font-family: "Montserrat-Regular";
+    color: white;
+    margin-right: 150px;
+    margin-top: 50px;
+    font-size: 16px;
+    text-align: right;
+    display: flex;
+    justify-content: end;
+    align-items: flex-end;
+}
+
+.button_footer1 {
+    background-color: rgba(217, 217, 217, 0.2) ;
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    text-align: center;
+    border: none;
+    border-radius: 45px;
+    font-size: 24px;
+    font-family: 'Montserrat-Regular';
+    padding: 30px 30px;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+}
+
+.button_footer2 {
+    background-color: rgba(217, 217, 217, 0.2) ;
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    text-align: center;
+    border: none;
+    border-radius: 45px;
+    font-size: 24px;
+    font-family: 'Montserrat-Regular';
+    padding: 30px 30px;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+}
+
+
+.button_footer3 {
+    background-color: rgba(217, 217, 217, 0.2) ;
+    backdrop-filter: blur(60px);
+    color: #ffffff;
+    text-align: center;
+    border: none;
+    border-radius: 45px;
+    font-size: 24px;
+    font-family: 'Montserrat-Regular';
+    padding: 30px 30px;
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+}
+
+
+.button_footer1:hover {
+    background-color: rgba(60, 72, 181, 0.75);
+    box-shadow: 1px 1px 6px rgba(255, 255, 255, 1);
+    transition: 0.5s;
+}
+
+.button_footer2:hover {
+    background-color: rgba(33, 177, 255, 0.75);
+    box-shadow: 1px 1px 6px rgba(255, 255, 255, 1);
+    transition: 0.5s;
+}
+
+.button_footer3:hover {
+    background-color: rgba(255, 0, 4, 0.75);
+    box-shadow: 1px 1px 6px rgba(255, 255, 255, 1);
+    transition: 0.5s;
+}
+
+.buttons_footer {
+    display: flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-right: 140px;
+}
+
+
+@font-face {
+	font-family: 'Montserrat-Regular'; 
+	src: url(fonts/Montserrat-Regular.ttf);
+}
+
+@font-face {
+	font-family: 'Montserrat-SemiBold'; 
+	src: url(fonts/Montserrat-SemiBold.ttf);
+}
+
+@font-face {
+	font-family: 'Montserrat-Bold'; 
+	src: url(fonts/Montserrat-Bold.ttf);
+}
+
+@font-face {
+	font-family: 'Montserrat-Medium'; 
+	src: url(fonts/Montserrat-Medium.ttf);
+}
+
+@font-face {
+	font-family: 'NauryzRedKeds'; 
+	src: url(fonts/behance-66279ce7757fe.tff);
+}
+
+@media screen and (min-width: 1401px) {
+    .text_footer1{
+        font-size: 60px;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    .text_footer1{
+        font-size: 40px;
+
+    }
+}
